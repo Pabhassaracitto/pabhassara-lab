@@ -35,10 +35,10 @@
     <h1 class="detail-title">Palineti</h1>
     <p class="detail-tagline">Hành trình học từ vựng &amp; ngữ pháp tiếng Pali — cổ ngữ của Tam Tạng — qua 26 bài học tương tác, mở ra cho mọi truyền thống Phật giáo.</p>
     <div class="badges" style="margin-bottom:10px;">
-      <span class="badge">Flutter</span>
-      <span class="badge">25 locale</span>
-      <span class="badge">GitHub Pages</span>
-      <span class="badge">Morphology engine</span>
+      <span class="badge">26 bài theo ngày</span>
+      <span class="badge">Mở web là học ngay</span>
+      <span class="badge">Nhiều ngôn ngữ</span>
+      <span class="badge">Có audio đang làm</span>
     </div>
     <div class="detail-actions">
       <a href="https://pabhassaracitto.github.io/palineti/" class="btn btn-primary btn-app" target="_blank" rel="noopener">Mở bản web ↗</a>
@@ -52,14 +52,12 @@
   <div class="container">
     <p class="section-label">Tổng quan</p>
     <h2 class="section-title">Pali — không còn là rào cản</h2>
-    <p>Palineti đưa tiếng Pali — ngôn ngữ của Tam Tạng — tới gần người học qua <strong>26 bài học theo ngày</strong> (<code>lesson_01_data.dart … lesson_26_data.dart</code> trong mã nguồn). Mỗi bài kết hợp từ vựng, ngữ pháp và bài tập tương tác để bạn học từng bước, từ chào hỏi đơn giản tới chia động từ và biến cách danh từ. Ứng dụng chạy <strong>trực tiếp trên trình duyệt</strong> tại <a href="https://pabhassaracitto.github.io/palineti/" target="_blank" rel="noopener">pabhassaracitto.github.io/palineti</a> nhờ workflow <code>deploy_web.yml</code> tự động triển khai từ nhánh main — không cần cài đặt vẫn thử được ngay.</p>
-    <p>Điểm tựa của Palineti là <strong>engine hình thái học Pali</strong>: bộ quy tắc paradigm, dạng bất quy tắc, nhãn ngữ pháp nhẹ và bảng biến cách (declension) hiển thị qua <code>declension_table_widget</code> &amp; <code>morph_visual_widget</code>. Thay vì học vẹt bảng chia, bạn chạm vào một từ và thấy nó biến hình theo số, giống, cách — trực quan như đang “mổ xẻ” ngôn ngữ. Các màn hình <code>home_screen</code>, <code>day_navigator</code>, <code>phase_navigator</code>, <code>lesson_detail</code>, <code>quiz/mind_game/read_listen</code> và <code>vocab_list/detail</code> dẫn dắt bạn qua từng pha học.</p>
-    <p>Dự án xây bằng Flutter (Dart <code>^3.11.1</code>, <code>version 1.0.0+1</code> trong pubspec — tag phát hành <code>v0.3.0</code> ngày 27/09/2026, <strong>hai chuỗi chưa đồng bộ</strong>), hỗ trợ <strong>26 locale giao diện × 76 key</strong> (<code>app_ar/bn/bo/de/en/es/fr/hi/id/it/ja/km/ko/lo/mn/mr/my/pt/ru/si/ta/te/th/vi/zh.arb</code>, 0 thiếu key), lưu tùy chọn bằng <code>shared_preferences</code> (chỉ lưu locale; tiến trình học và SRS <code>isCompleted</code>/<code>nextReview</code> hiện chỉ nằm trong RAM). Đây là dự án đa nền tảng, mã nguồn mở — cộng đồng Phật giáo từ Sri Lanka, Myanmar, Thái Lan, Tây Tạng… đều có thể học Pali bằng ngôn ngữ mẹ đẻ.</p>
-    <div style="background:rgba(155,74,60,0.08);border:1px solid var(--border);border-left:4px solid var(--terracotta);border-radius:var(--radius);padding:18px 20px;margin:20px 0;max-width:780px;">
-      <p class="section-label" style="margin-bottom:8px;color:var(--terracotta);">Hạn chế đã biết (README 09/11/2026)</p>
-      <p style="font-size:0.88rem;color:var(--text-soft);margin:0;line-height:1.7;">Engine biến cách chỉ <strong>masc_a</strong> (nara, Buddha) + <code>go</code>/<code>satthu</code> — 96 paradigm ID trong dữ liệu nhưng phần lớn trả về root · Không có audio/TTS (listening quiz hiện là đọc hiểu) · Hindi: 25,7% chưa dịch, 12,3% mất thuật ngữ Pāḷi · Không lưu tiến trình, test mỏng (4 file), <code>applicationId</code> vẫn <code>com.example.palineti</code>, LICENSE là TODO. Linear: PaliNeti <em>onTrack</em>, tiến độ 7,5% — đang hoàn thiện bản dịch Sinhala → Hindi → Chinese.</p>
+    <p>Palineti giúp bạn làm quen tiếng Pali — ngôn ngữ của Tam Tạng — một cách nhẹ nhàng, <strong>mỗi ngày một bài</strong>, tổng cộng 26 bài từ dễ đến khó. Mỗi bài có từ vựng, một chút ngữ pháp và bài tập ngắn để bạn vừa học vừa thực hành. Đặc biệt, bạn có thể <strong>mở web là học ngay</strong> tại <a href="https://pabhassaracitto.github.io/palineti/" target="_blank" rel="noopener">pabhassaracitto.github.io/palineti</a>, không cần cài đặt.</p>
+    <p>Thay vì học thuộc bảng chia động từ khô khan, bạn chỉ cần chạm vào một từ và xem nó biến đổi theo số ít/nhiều, giống hay cách — trực quan như đang “mổ xẻ” ngôn ngữ. Mỗi bài đi qua các chặng: đọc — nghe — làm quiz — chơi trò nhớ từ.</p>
+    <p>App có giao diện tiếng Việt và nhiều ngôn ngữ khác, để bạn bè từ Sri Lanka, Myanmar, Thái Lan, Tây Tạng… cùng học được. Nội dung đang được hoàn thiện dần, ưu tiên các bản dịch Sinhala, Hindi và tiếng Trung.</p>
+    <div style="background:rgba(155,74,60,0.06);border:1px solid var(--border);border-left:4px solid var(--terracotta);border-radius:var(--radius);padding:16px 18px;margin:18px 0;max-width:780px;">
+      <p style="font-size:0.92rem;color:var(--text-soft);margin:0;line-height:1.7;"><strong>Lưu ý nhỏ:</strong> Hiện app mới làm xong phần chia từ cơ bản (như <em>nara, Buddha</em>), các dạng khác đang làm tiếp. Phần nghe hiện chủ yếu là đọc hiểu, chưa có giọng đọc. Tiến trình học sẽ được lưu lại đầy đủ ở bản sau — hiện bạn học lại từ đầu nếu tắt app.</p>
     </div>
-    <p class="overview-note">Nguồn: README của <code>Pabhassaracitto/palineti</code> (cập nhật 09/11/2026, commit <code>118e80a</code>), 26 locale × 76 key, sidecar 537 entry/locale; Linear project PaliNeti. Audit <code>audit_locales.py</code> &amp; <code>audit_vocab_coverage.py</code> báo 196 từ untraced / 159 never listed (trần CI 203/162).</p>
   </div>
 </section>
 
@@ -75,23 +73,23 @@
       </article>
       <article class="feature-item">
         <span class="feature-icon">◈</span>
-        <h4>Engine hình thái học</h4>
-        <p>Paradigm, dạng bất quy tắc, bảng biến cách tương tác — chạm vào từ để thấy cách chia theo số/giống/cách.</p>
+        <h4>Chạm để thấy cách chia từ</h4>
+        <p>Chạm vào một từ để xem nó biến đổi theo số ít/nhiều hay cách dùng — dễ hiểu hơn học thuộc bảng.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">◎</span>
-        <h4>Đọc — Nghe — Quiz — Mind game</h4>
-        <p>Bốn pha trong mỗi bài: đọc hiểu, nghe, trắc nghiệm và trò chơi trí nhớ — học qua nhiều giác quan.</p>
+        <h4>Học qua nhiều giác quan</h4>
+        <p>Mỗi bài có đọc hiểu, nghe, trắc nghiệm và trò chơi trí nhớ — học mà không chán.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">▭</span>
-        <h4>Từ vựng có ngữ cảnh</h4>
-        <p>Danh sách từ (<code>vocab_list</code>) và trang chi tiết từ (<code>vocab_detail</code>) với thẻ từ, ví dụ câu và liên kết bài học.</p>
+        <h4>Từ vựng có ví dụ</h4>
+        <p>Mỗi từ đều có ví dụ câu và liên kết tới bài học, để bạn thấy cách dùng trong thực tế.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">🌐</span>
-        <h4>25 ngôn ngữ giao diện</h4>
-        <p>Từ Việt, Anh, Sinhala, Myanmar, Thái, Hindi, Tây Tạng… tới Ả Rập, Trung, Nhật, Hàn — đổi ngay trong Settings.</p>
+        <h4>Nhiều ngôn ngữ</h4>
+        <p>Có tiếng Việt, Anh, Sinhala, Myanmar, Thái, Hindi, Tây Tạng… — đổi ngôn ngữ ngay trong Cài đặt.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">⬢</span>
@@ -112,7 +110,7 @@
         <span class="step-num">1</span>
         <div class="step-body">
           <h4>Bước 1 — Mở thử ngay trên web (không cần cài)</h4>
-          <p>Cách nhanh nhất: bấm <a href="https://pabhassaracitto.github.io/palineti/" target="_blank" rel="noopener">Mở bản web</a> ở đầu trang này. App sẽ chạy trực tiếp trong trình duyệt — thử đổi ngôn ngữ ở Settings (biểu tượng 🌐) sang tiếng Việt nếu cần. Muốn cài trên máy, vào <a href="https://github.com/Pabhassaracitto/palineti/releases/tag/v0.3.0" target="_blank" rel="noopener">Releases v0.3.0</a> và tải <code>palineti-Android-ARM64-0.3.0.apk</code>, <code>palineti-Windows-0.3.0.zip</code> hoặc <code>palineti-Linux-0.3.0.zip</code>, hoặc <code>app-release.aab</code>.</p>
+          <p>Cách nhanh nhất: bấm <a href="https://pabhassaracitto.github.io/palineti/" target="_blank" rel="noopener">Mở bản web</a> ở đầu trang này — chạy ngay trong trình duyệt, không cần cài. Thử đổi ngôn ngữ sang tiếng Việt ở Cài đặt (biểu tượng 🌐). Nếu muốn cài trên điện thoại hay máy tính, bạn vào <a href="https://github.com/Pabhassaracitto/palineti/releases/tag/v0.3.0" target="_blank" rel="noopener">trang tải Palineti</a> để chọn bản phù hợp.</p>
         </div>
       </li>
       <li class="step">
@@ -126,7 +124,7 @@
         <span class="step-num">3</span>
         <div class="step-body">
           <h4>Bước 3 — Dùng tính năng cốt lõi: bảng biến cách</h4>
-          <p>Khi gặp từ mới, chạm vào thẻ từ (<code>vocab_card</code>) để mở trang chi tiết. Ở đó, bảng <strong>declension</strong> cho thấy từ biến hình theo cách (nominative, accusative…) và số (ít/nhiều). Thử đổi “giống” hoặc “số” và quan sát hậu tố thay đổi — đó chính là cách Pali hoạt động, và bạn đang học qua thao tác thay vì ghi nhớ chay.</p>
+          <p>Khi gặp từ mới, chạm vào thẻ từ để xem chi tiết. Bạn sẽ thấy bảng biến đổi của từ đó theo số ít/nhiều hay cách dùng — thử đổi “giống” hoặc “số” và xem đuôi từ thay đổi thế nào. Học qua thao tác sẽ nhớ lâu hơn học thuộc lòng.</p>
         </div>
       </li>
     </ol>
@@ -142,8 +140,8 @@
         <p>Bản web cần mạng lần đầu để tải; sau đó nội dung bài học nằm trong app. Bản cài đặt (APK/zip) chạy offline sau khi cài xong.</p>
       </details>
       <details>
-        <summary>Tôi muốn đóng góp bản dịch?</summary>
-        <p>Dự án dùng <code>lib/l10n/*.arb</code> cho bản dịch (25 locale hiện có). Bạn có thể mở issue trên GitHub để trao đổi về locale mới — xem khối Góp ý bên dưới.</p>
+        <summary>Tôi muốn góp sức dịch?</summary>
+        <p>Rất hoan hỷ! Bạn có thể gửi góp ý ở khối “Góp ý &amp; báo lỗi” bên dưới — cho biết bạn muốn dịch sang ngôn ngữ nào, nhóm sẽ liên hệ.</p>
       </details>
     </div>
   </div>

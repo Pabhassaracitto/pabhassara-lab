@@ -37,10 +37,10 @@
     <h1 class="detail-title">In4Up</h1>
     <p class="detail-tagline">Đa phương tiện đa nền tảng cho học ngôn ngữ chuyên sâu &amp; nghe Pháp — một nơi duy nhất để nghe, đọc, nói, viết, hiểu và ghi nhớ.</p>
     <div class="badges" style="margin-bottom:10px;">
-      <span class="badge">Flutter</span>
-      <span class="badge">Native C++ / FFI</span>
-      <span class="badge">UltraTimeStretch Engine V2</span>
-      <span class="badge">Offline-first</span>
+      <span class="badge">Nghe chậm vẫn rõ tiếng</span>
+      <span class="badge">Dùng offline</span>
+      <span class="badge">Android · iOS · Windows · Linux</span>
+      <span class="badge">26 ngôn ngữ</span>
     </div>
     <div class="detail-actions">
       <a href="https://github.com/Pabhassaracitto/In4Up/releases/tag/1.25.0" class="btn btn-primary btn-app" target="_blank" rel="noopener">Tải bản 1.25.0 ↓</a>
@@ -54,14 +54,14 @@
   <div class="container">
     <p class="section-label">Tổng quan</p>
     <h2 class="section-title">Nghe chậm, đọc sâu, nhớ lâu — tất cả trong một studio</h2>
-    <p>In4Up là “study studio” offline-first được xây cho hành giả muốn nghe Pháp và người học ngôn ngữ cần luyện nghe chuyên sâu. Thay vì mở nhiều app rời rạc, bạn có một không gian duy nhất để <strong>nghe ở tốc độ siêu chậm (từ 0.05× tới 10×)</strong>, đọc văn bản Pali/Anh/Việt với lớp IPA, shadowing theo câu và ôn lại bằng vườn ký ức — tất cả hoạt động kể cả khi không có mạng.</p>
-    <p>Điểm khác biệt nằm ở engine <strong>UltraTimeStretch V2</strong> viết bằng C++ gọi qua Dart FFI: kéo giãn thời gian nhưng giữ nguyên âm sắc (formant-preserving), nên giọng nói vẫn tự nhiên ở 0.5× hay 0.3×. Kết hợp với Silero VAD tự tách mốc thời gian (auto-TOC), rolling waveform hiển thị trực quan và đồng bộ audio↔text, việc nghe đi nghe lại một đoạn Pháp thoại trở nên nhẹ nhàng và chính xác hơn.</p>
-    <p>Ứng dụng lưu dữ liệu cục bộ bằng Hive, đồng bộ tùy chọn qua Firebase (last-writer-wins + tombstones) và chỉ dùng AI đám mây khi bạn tự gắn API key (BYOK). Trên thiết bị, In4Up có thể chạy mô hình GGUF như Gemma hay Hy-MT để hỗ trợ dịch/gợi ý mà không gửi dữ liệu ra ngoài. 26 ngôn ngữ giao diện (555 thông điệp) được hỗ trợ và bản phát hành được phân phối trực tiếp qua GitHub Releases, không qua cửa hàng ứng dụng.</p>
-    <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;margin:20px 0;max-width:780px;">
-      <p class="section-label" style="margin-bottom:10px;">Thực trạng đo lại 09/11/2026</p>
-      <p style="font-size:0.9rem;color:var(--text-soft);margin:0;line-height:1.7;">Bảng công việc <strong>215 thẻ</strong> — ✅ 94 xong · 🔄 94 đang làm · 📋 21 đề xuất · 🚫 4 chặn. Mã nguồn <strong>750 tệp Dart / 332.640 dòng</strong> trong <code>lib/</code> + <strong>7.048 dòng C/C++</strong> (ngoài submodule) · <strong>278 tệp test</strong> · <strong>38 ADR</strong> (0022–0026 của chu kỳ này) · <strong>48 PLAN</strong> · <strong>25 module</strong> · CI 5 workflow. Bản mới nhất <strong>1.25.0+25</strong> — 4/4 job nền tảng xanh (Android · iOS · Windows · Linux). Nguồn duy nhất: <code>docs/project/KANBAN.md</code>.</p>
-    </div>
-    <p class="overview-note">Nguồn: README của <code>Pabhassaracitto/In4Up</code> (nhánh main, tag 1.25.0, commit 3df31e92, ngày 09/11/2026), đo lại bằng lệnh trong mục “How these numbers are produced”. Giấy phép source-available phi thương mại.</p>
+    <p>In4Up gom việc học vào một chỗ: bạn có thể <strong>nghe chậm lại để bắt kịp từng chữ</strong>, đọc tài liệu kèm phiên âm, tập nói theo mẫu và ôn lại — mà không cần đổi qua nhiều app khác nhau. Rất hợp cho hành giả nghe Pháp thoại dài hay người học ngoại ngữ cần luyện nghe sâu.</p>
+    <p>Khi nghe ở tốc độ chậm (ví dụ 0.5× hay 0.3×), giọng nói vẫn tự nhiên, không bị rè hay méo. App tự tách câu, hiện sóng âm trực quan và cho phép lặp một đoạn ngắn — việc nghe đi nghe lại một câu Pháp trở nên nhẹ nhàng hơn.</p>
+    <p>Mọi dữ liệu học tập đều lưu trên máy của bạn, dùng được cả khi không có mạng. Nếu muốn, bạn có thể bật đồng bộ hoặc dùng thêm AI hỗ trợ dịch/gợi ý — hoàn toàn tự chọn, không bắt buộc. App hiện có tiếng Việt và nhiều ngôn ngữ khác, tải trực tiếp từ trang phát hành, không cần qua cửa hàng ứng dụng.</p>
+    <details style="margin:16px 0;max-width:780px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px;">
+      <summary style="cursor:pointer;font-weight:600;font-size:0.92rem;">Dành cho người thích tìm hiểu kỹ →</summary>
+      <p style="font-size:0.88rem;color:var(--text-soft);margin:10px 0 0;line-height:1.7;">Engine <strong>UltraTimeStretch V2</strong> (C++), Silero VAD + Whisper tách mốc câu, rolling waveform, đồng bộ audio↔text, lưu cục bộ Hive, đồng bộ Firebase tùy chọn (BYOK), chạy mô hình GGUF (Gemma/Hy-MT, VieNeu-TTS) trên máy. Bản <strong>1.25.0+25</strong> chạy tốt trên cả Android, iOS, Windows và Linux. Nguồn: README <code>Pabhassaracitto/In4Up</code> 09/11/2026.</p>
+    </details>
+    <p class="overview-note">In4Up được phát triển liên tục và phát hành qua GitHub Releases. Giấy phép source-available phi thương mại.</p>
   </div>
 </section>
 
@@ -69,57 +69,47 @@
 <section class="detail-section fade-in">
   <div class="container">
     <p class="section-label">Tính năng chính</p>
-    <h2 class="section-title">Bảy studio trong một</h2>
+    <h2 class="section-title">Tất cả trong một — nghe, đọc, nói, viết, hiểu, nhớ</h2>
     <div class="feature-grid">
       <article class="feature-item">
         <span class="feature-icon">◐</span>
-        <h4>Listen — nghe siêu chậm</h4>
-        <p>Time-stretch 0.05×–10× giữ âm sắc, lặp A–B, rolling waveform và auto-TOC bằng Silero VAD + Whisper.</p>
+        <h4>Nghe — chậm mà rõ</h4>
+        <p>Nghe chậm tới 0.05× mà vẫn tự nhiên, lặp một câu (A–B) và xem sóng âm để bám theo nhịp nói.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">◎</span>
-        <h4>Speak — shadowing &amp; chấm điểm</h4>
-        <p>Luyện nói theo mẫu, chấm điểm ở mức âm vị (phoneme-level) để biết mình phát âm đúng tới đâu.</p>
+        <h4>Nói — tập theo mẫu</h4>
+        <p>Nói theo câu mẫu và được gợi ý chỗ phát âm cần sửa, giúp tự tin hơn khi nói.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">▭</span>
-        <h4>Watch — video &amp; phụ đề</h4>
-        <p>Xem video cục bộ kèm phụ đề đồng bộ, tua chính xác theo câu — thuận tiện cho bài giảng dài.</p>
+        <h4>Xem — video kèm phụ đề</h4>
+        <p>Xem bài giảng video với phụ đề, tua chính xác theo câu để học kỹ đoạn khó.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">⬙</span>
-        <h4>Read — reader tương tác</h4>
-        <p>Đọc PDF/Web/Tipiṭaka, lớp IPA qua MDX→CMUdict→G2P, bảng màu Okabe-Ito thân thiện với người mù màu.</p>
+        <h4>Đọc — có phiên âm</h4>
+        <p>Đọc tài liệu Pali/Anh/Việt kèm phiên âm IPA và màu sắc dễ nhìn, kể cả PDF hay kinh điển.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">✎</span>
-        <h4>Write — viết chủ động</h4>
-        <p>Điền khuyết (cloze), diễn đạt lại, tóm tắt với chấm điểm heuristic ngay trên máy.</p>
+        <h4>Viết — luyện chủ động</h4>
+        <p>Ôn bằng cách điền từ còn thiếu, diễn đạt lại hay tóm tắt ngắn — app gợi ý ngay.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">⇄</span>
-        <h4>Understand — đồng bộ audio↔text</h4>
-        <p>Căn chỉnh âm thanh và văn bản, chế độ song ngữ giúp vừa nghe vừa đối chiếu nghĩa.</p>
+        <h4>Hiểu — nghe và đọc khớp nhau</h4>
+        <p>Âm thanh và chữ chạy đồng bộ, có thể xem song ngữ để đối chiếu nghĩa dễ hơn.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">✦</span>
-        <h4>Remember — Memory Garden</h4>
-        <p>Ôn tập ngắt quãng SM-2 &amp; FSRS, “Learn by Heart” — vườn ký ức nhắc đúng lúc, không nhồi nhét.</p>
+        <h4>Nhớ — vườn ký ức</h4>
+        <p>App nhắc ôn đúng lúc, không nhồi nhét — nhớ lâu hơn với vài phút mỗi ngày.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">⬢</span>
-        <h4>Offline-first &amp; GGUF on-device</h4>
-        <p>Lưu cục bộ Hive, đồng bộ Firebase tùy chọn; chạy mô hình GGUF (Gemma/Hy-MT, VieNeu-TTS 170/292 MB) trực tiếp trên máy khi cần.</p>
-      </article>
-      <article class="feature-item">
-        <span class="feature-icon">◰</span>
-        <h4>Media tools &amp; Edge TTS</h4>
-        <p>FFmpeg bằng argument vector (hủy được), xuất đoạn A–B, tách audio từ video; 8 giọng Edge Neural + VieNeu voice cloning.</p>
-      </article>
-      <article class="feature-item">
-        <span class="feature-icon">⬔</span>
-        <h4>6-axis Knowledge &amp; Tipiṭaka</h4>
-        <p>6 kỹ năng read-only, Dictionary .db SQLite, YouTube LRC ~60 phút, Tipiṭaka quản lý DB, Cabin chống mất câu.</p>
+        <h4>Dùng không cần mạng</h4>
+        <p>Học offline hoàn toàn; khi cần có thể bật đồng bộ hoặc AI hỗ trợ dịch ngay trên máy.</p>
       </article>
     </div>
   </div>
@@ -136,28 +126,28 @@
         <span class="step-num">1</span>
         <div class="step-body">
           <h4>Bước 1 — Tải và cài đặt</h4>
-          <p>Vào <a href="https://github.com/Pabhassaracitto/In4Up/releases/tag/1.25.0" target="_blank" rel="noopener">trang Releases của In4Up</a> và chọn tệp đúng nền tảng: <code>.apk</code> cho Android (arm64-v8a), <code>.ipa</code> cho iOS, <code>.zip</code> cho Windows, <code>.tar.gz</code> cho Linux. Android cần Android 8+ (minSdk 24); iOS cần 15.5 trở lên. Mở tệp để cài — không cần tài khoản cửa hàng.</p>
+          <p>Vào <a href="https://github.com/Pabhassaracitto/In4Up/releases/tag/1.25.0" target="_blank" rel="noopener">trang tải In4Up</a> và chọn tệp cho thiết bị: Android, iPhone, Windows hay Linux. Mở tệp để cài là dùng được ngay.</p>
         </div>
       </li>
       <li class="step">
         <span class="step-num">2</span>
         <div class="step-body">
           <h4>Bước 2 — Thêm nội dung của bạn</h4>
-          <p>Mở app lần đầu, cấp quyền truy cập tệp nếu được hỏi. Nhập audio/video/PDF của bạn vào Studio tương ứng (Listen/Watch/Read). Với audio, In4Up sẽ tự tạo “mục lục” câu bằng Silero VAD + Whisper để bạn chạm là nhảy tới câu đó.</p>
+          <p>Mở app lần đầu và cho phép truy cập tệp nếu được hỏi. Đưa audio, video hoặc PDF vào mục tương ứng — app sẽ tự tách thành từng câu để bạn chạm là nghe.</p>
         </div>
       </li>
       <li class="step">
         <span class="step-num">3</span>
         <div class="step-body">
           <h4>Bước 3 — Nghe chậm và shadowing cốt lõi</h4>
-          <p>Trong Listen Studio, kéo thanh tốc độ xuống 0.5× hoặc 0.3× — giọng vẫn tự nhiên nhờ UltraTimeStretch V2. Đặt điểm A–B để lặp một câu, bật rolling waveform để thấy chỗ ngắt câu. Khi đã nghe rõ, chuyển sang Speak Studio: bật “Shadowing”, nói theo mẫu và xem điểm phoneme để chỉnh phát âm.</p>
+          <p>Thử kéo tốc độ xuống 0.5× hay 0.3× — giọng vẫn tự nhiên. Chọn một câu để lặp lại (A–B), nghe cho rõ rồi chuyển qua mục “Nói theo” để tập nói theo mẫu và xem gợi ý sửa phát âm.</p>
         </div>
       </li>
       <li class="step">
         <span class="step-num">4</span>
         <div class="step-body">
           <h4>Bước 4 — Ôn lại trong Memory Garden</h4>
-          <p>Những câu/từ bạn đánh dấu sẽ vào Memory Garden. Mỗi ngày mở “Remember” — app nhắc ôn theo lịch SM-2/FSRS. Trả lời đúng thì khoảng cách ôn dài ra; sai thì được nhắc sớm hơn. Kiên trì vài phút mỗi ngày hiệu quả hơn học dồn.</p>
+          <p>Những câu hay từ bạn đánh dấu sẽ vào “Vườn ký ức”. Mỗi ngày mở app, bạn sẽ được nhắc ôn lại — đúng nhiều thì thưa dần, sai thì nhắc sớm hơn. Vài phút mỗi ngày là đủ.</p>
         </div>
       </li>
     </ol>
@@ -166,19 +156,15 @@
     <div class="faq">
       <details>
         <summary>App có cần mạng không?</summary>
-        <p>Không — tính năng cốt lõi hoạt động offline hoàn toàn (Hive + engine C++ local). Mạng chỉ cần khi bạn bật đồng bộ Firebase hoặc dùng AI đám mây BYOK.</p>
+        <p>Không. Mở app là học được ngay. Chỉ khi bạn muốn đồng bộ giữa các máy hoặc dùng AI hỗ trợ thì mới cần mạng.</p>
       </details>
       <details>
-        <summary>Tôi có thể chạy trên máy tính không?</summary>
-        <p>Có. Từ bản 1.22–1.25, <strong>Windows và Linux đều build xanh &amp; phát hành đủ</strong> — 4/4 job nền tảng xanh (đã sửa <code>webkit2gtk-4.1</code> và <code>CI-WINDOWS-01</code>). Bản Web là light reader — các engine native (FFI) không có trên web. Hãy chọn đúng tệp trong trang Releases.</p>
+        <summary>Tôi có thể dùng trên máy tính không?</summary>
+        <p>Có. In4Up chạy trên cả điện thoại (Android, iPhone) và máy tính (Windows, Linux). Bản trên trình duyệt thì gọn nhẹ hơn, chỉ để đọc.</p>
       </details>
       <details>
-        <summary>Tốc độ chậm có làm méo giọng không?</summary>
-        <p>Không đáng kể. Engine C++ UltraTimeStretch V2 giữ formant (âm sắc) nên giọng vẫn tự nhiên ở tốc độ rất chậm — khác với việc chỉ kéo giãn thô.</p>
-      </details>
-      <details>
-        <summary>Tôi là lập trình viên — chạy từ mã nguồn thế nào?</summary>
-        <p>Cài Flutter 3.44.1 (bản CI-pin), chạy <code>git submodule update --init</code> cho native engines, rồi <code>flutter pub get</code> và <code>flutter run --flavor stable</code> (Android có các flavor stable/dev/beta; compileSdk 36 / targetSdk 35 / NDK 28.2 / Java 17). Xem thêm trong README của repo.</p>
+        <summary>Nghe chậm có bị méo giọng không?</summary>
+        <p>Không đáng kể — giọng vẫn tự nhiên dù bạn nghe rất chậm, nên dễ bắt kịp từng chữ.</p>
       </details>
     </div>
   </div>
