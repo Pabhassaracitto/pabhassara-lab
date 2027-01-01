@@ -35,10 +35,10 @@
     <h1 class="detail-title">ZenGlish</h1>
     <p class="detail-tagline">Học tiếng Anh trong tinh thần chánh niệm &amp; trí tuệ Theravāda — mỗi bài học là một câu chuyện Pháp, mỗi câu tiếng Anh là một hơi thở tỉnh thức.</p>
     <div class="badges" style="margin-bottom:10px;">
-      <span class="badge">Flutter</span>
-      <span class="badge">Text-to-Speech</span>
-      <span class="badge">Offline-first</span>
-      <span class="badge">Android beta</span>
+      <span class="badge">8 bài A1→B1</span>
+      <span class="badge">Học qua tình huống thiền viện</span>
+      <span class="badge">Có audio</span>
+      <span class="badge">Dùng trên web</span>
     </div>
     <div class="detail-actions">
       <a href="https://github.com/Pabhassaracitto/zenglish/releases/tag/v1.1.2" class="btn btn-primary btn-app" target="_blank" rel="noopener">Tải bản v1.1.2 ↓</a>
@@ -51,10 +51,10 @@
   <div class="container">
     <p class="section-label">Tổng quan</p>
     <h2 class="section-title">Tiếng Anh như một pháp hành</h2>
-    <p>ZenGlish dạy tiếng Anh không qua giáo trình khô khan mà qua <strong>8 bài học beta</strong> xoay quanh các chủ đề Pháp — chánh niệm, từ bi, vô thường — được lưu sẵn trong <code>assets/data/lessons/</code>. Mỗi bài là một câu chuyện ngắn song ngữ, kèm từ vựng chọn lọc và câu hỏi gợi mở để bạn vừa học ngôn ngữ vừa chiêm nghiệm. Trang <strong>Library (/lessons)</strong> liệt kê đủ 8 bài, còn <strong>Home</strong> gợi ý bài tiếp theo và 4 thẻ “quick-dharma” để ôn nhanh.</p>
-    <p>Âm thanh được xử lý minh bạch: <strong>11 tệp audio giọng tổng hợp</strong> (pre-rendered synthetic voice) thuộc AudioCatalog được host trên Hugging Face — app ưu tiên thứ tự <em>assets → đã tải về → stream</em> và luôn gắn nhãn “giọng tổng hợp”; khi có bản thu thật, bản thật được ưu tiên. Các bài ngoài catalog dùng <strong>TTS của thiết bị</strong> qua interface <code>SpeechSynthesizer</code>. Toàn bộ tiến trình và hồ sơ lưu cục bộ bằng SharedPreferences, <strong>không cần tài khoản, không đồng bộ</strong>, và AI từ xa bị vô hiệu hóa ngay cả khi có <code>OPENAI_API_KEY</code>.</p>
-    <p>ZenGlish hiện ở giai đoạn <strong>Android beta nội bộ</strong>, chưa phát hành trên cửa hàng — bản dựng debug được xuất tự động qua CI thành artifact <code>android-offline-beta-debug-&lt;run_id&gt;</code>. Dự án pin Flutter 3.44.0 (<code>env.FLUTTER_VERSION_DEFAULT</code> trong <code>.github/workflows/quality.yml</code>), dùng font tiêu đề Merriweather đóng gói sẵn và quản lý bản dịch duy nhất qua <code>lib/l10n/*.arb</code> (sinh bằng <code>flutter gen-l10n</code>, không sửa tay). Phiên bản trong pubspec <code>1.0.1-beta.1+2</code> chỉ là kế hoạch, chưa phải bản phát hành APK.</p>
-    <p class="overview-note">Nguồn: README của <code>Pabhassaracitto/zenglish</code> (nhánh main, tag v1.1.2 ngày 2026-10-24), đọc qua gh api. Các chi tiết AudioCatalog/TTS/offline lấy nguyên văn từ tài liệu.</p>
+    <p>ZenGlish dạy tiếng Anh qua những tình huống rất đời thường ở thiền viện — từ lúc mới đến, sinh hoạt hằng ngày, đến lúc trình pháp về hơi thở hay giữ giới. Bài học xếp theo trình độ <strong>từ A1 (mới bắt đầu) đến B1 (trung cấp)</strong>, mỗi bài là một câu chuyện ngắn kèm từ vựng và câu hỏi để bạn vừa học tiếng Anh vừa chiêm nghiệm.</p>
+    <p>Hiện có <strong>8 bài</strong> để học thử — 4 bài đầu đã được duyệt kỹ nội dung, các bài còn lại đang hoàn thiện dần. Bạn có thể mở <strong>Thư viện bài học</strong> để xem hết, hoặc để trang chủ gợi ý bài tiếp theo phù hợp.</p>
+    <p>Về âm thanh: mỗi bài đều có audio để nghe — app ghi rõ đâu là giọng máy tạo sẵn, đâu là giọng người thật (khi có). Bạn có thể tải audio về nghe offline, hoặc nghe trực tiếp. Mọi tiến trình học đều lưu trên máy của bạn, không cần tài khoản, không gửi dữ liệu đi đâu.</p>
+    <p class="overview-note">ZenGlish hiện ở giai đoạn thử nghiệm — có bản web tại <a href="https://pabhassaracitto.github.io/zenglish/" target="_blank" rel="noopener">pabhassaracitto.github.io/zenglish</a> và bản Android để tải về.</p>
   </div>
 </section>
 
@@ -65,33 +65,33 @@
     <div class="feature-grid">
       <article class="feature-item">
         <span class="feature-icon">⬙</span>
-        <h4>8 bài học beta theo chủ đề Pháp</h4>
-        <p>Câu chuyện song ngữ, từ vựng chọn lọc và câu hỏi chiêm nghiệm — mỗi bài là một buổi thực tập ngắn.</p>
+        <h4>8 bài theo tình huống thực tế</h4>
+        <p>Từ “Đến thiền viện lần đầu” đến “Trình pháp về hơi thở” — mỗi bài là một câu chuyện gần gũi, dễ nhớ.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">◐</span>
-        <h4>Audio minh bạch — giọng tổng hợp có nhãn</h4>
-        <p>11 tệp synthetic voice trong AudioCatalog (Hugging Face) luôn ghi rõ “giọng tổng hợp”; bản thu thật được ưu tiên khi có.</p>
+        <h4>Nghe — biết rõ giọng nào</h4>
+        <p>App ghi rõ đâu là giọng máy, đâu là giọng người thật — minh bạch để bạn an tâm.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">◎</span>
-        <h4>TTS thiết bị cho mọi bài</h4>
-        <p>Bài ngoài catalog dùng <code>SpeechSynthesizer</code> gọi TTS của máy — không cần mạng, không gửi dữ liệu ra ngoài.</p>
+        <h4>Nghe lại từng câu</h4>
+        <p>Có thể nghe cả bài hoặc từng câu riêng lẻ, nhại theo để luyện nói — không cần mạng.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">▭</span>
-        <h4>Library &amp; Home gợi ý</h4>
-        <p>Library liệt kê đủ bài; Home gợi ý bài tiếp theo và 4 thẻ quick-dharma để ôn nhanh trong ngày.</p>
+        <h4>Thư viện bài học gọn gàng</h4>
+        <p>Vào thư viện để xem hết 8 bài, trang chủ sẽ gợi ý bài tiếp theo phù hợp với bạn.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">✎</span>
-        <h4>Hồ sơ &amp; tiến trình on-device</h4>
-        <p>Lưu cục bộ bằng SharedPreferences, không tài khoản, không đồng bộ — dữ liệu ở lại trên máy bạn.</p>
+        <h4>Tiến trình lưu trên máy</h4>
+        <p>Học tới đâu app nhớ tới đó, không cần tạo tài khoản — dữ liệu ở lại trên máy bạn.</p>
       </article>
       <article class="feature-item">
         <span class="feature-icon">⬢</span>
-        <h4>Offline-first, remote AI tắt</h4>
-        <p>Bài học và audio ưu tiên offline; AI đám mây bị vô hiệu hóa ngay cả khi cấu hình key — đúng tinh thần tối giản.</p>
+        <h4>Tập trung vào việc học</h4>
+        <p>Không quảng cáo, không thu thập dữ liệu — chỉ có bài học và câu hỏi gợi mở để bạn chiêm nghiệm.</p>
       </article>
     </div>
   </div>
@@ -107,21 +107,21 @@
         <span class="step-num">1</span>
         <div class="step-body">
           <h4>Bước 1 — Tải và cài đặt (Android beta)</h4>
-          <p>Mở <a href="https://github.com/Pabhassaracitto/zenglish/releases/tag/v1.1.2" target="_blank" rel="noopener">trang Releases của ZenGlish</a> và tải <code>zenglish-Android-ARM64-1.1.2.apk</code> (hoặc <code>app-release.aab</code> nếu bạn cài qua Play Console nội bộ). Trên điện thoại Android, cho phép “Cài từ nguồn không xác định” rồi mở tệp APK để cài. Hiện app chỉ phân phối beta nội bộ, chưa có trên App Store/Play Store.</p>
+          <p>Mở <a href="https://github.com/Pabhassaracitto/zenglish/releases/tag/v1.1.2" target="_blank" rel="noopener">trang tải ZenGlish</a> hoặc mở luôn <a href="https://pabhassaracitto.github.io/zenglish/" target="_blank" rel="noopener">bản web</a> để học thử không cần cài. Nếu tải file APK về điện thoại Android, bạn cho phép “Cài từ nguồn không xác định” rồi mở là dùng được.</p>
         </div>
       </li>
       <li class="step">
         <span class="step-num">2</span>
         <div class="step-body">
           <h4>Bước 2 — Chọn bài trong Library</h4>
-          <p>Mở app, vào tab <strong>Library (/lessons)</strong> để thấy đủ 8 bài beta. Bài nào có biểu tượng loa là đã có audio; chạm vào để xem nội dung song ngữ và từ vựng. Trang <strong>Home</strong> sẽ gợi ý bài tiếp theo dựa trên tiến trình của bạn.</p>
+          <p>Mở app và vào <strong>Thư viện</strong> để thấy đủ 8 bài. Bài nào có biểu tượng loa là đã có audio — chạm vào để xem nội dung song ngữ và từ mới. Trang chủ sẽ gợi ý bài tiếp theo cho bạn.</p>
         </div>
       </li>
       <li class="step">
         <span class="step-num">3</span>
         <div class="step-body">
           <h4>Bước 3 — Luyện nghe-nói cốt lõi</h4>
-          <p>Trong bài học, bấm nút phát để nghe — nếu là “giọng tổng hợp” sẽ có nhãn rõ ràng. Nghe một lần, sau đó bấm TTS để nghe lại từng câu và nhại theo (shadowing). Đọc câu hỏi chiêm nghiệm cuối bài và thử trả lời bằng tiếng Anh — không cần đúng hết, quan trọng là thực hành.</p>
+          <p>Trong bài học, bấm nút phát để nghe cả bài, hoặc nghe từng câu riêng lẻ rồi nhại theo. Cuối bài có câu hỏi gợi mở — bạn thử trả lời bằng tiếng Anh, không cần đúng hết, quan trọng là thực hành.</p>
         </div>
       </li>
     </ol>
@@ -133,16 +133,16 @@
         <p>Không bắt buộc. Bài học lưu sẵn trong app; audio ưu tiên tệp có sẵn trong máy, rồi mới stream từ Hugging Face nếu thiếu. TTS dùng giọng của thiết bị nên offline vẫn nghe được.</p>
       </details>
       <details>
-        <summary>“Giọng tổng hợp” là gì?</summary>
-        <p>Là audio được tạo trước bằng giọng máy (11 tệp trong AudioCatalog). App luôn ghi nhãn để bạn phân biệt với bản thu thật — khi có bản thu thật, app sẽ tự ưu tiên bản thật.</p>
+        <summary>“Giọng tổng hợp” nghĩa là gì?</summary>
+        <p>Là giọng do máy tạo ra — app luôn ghi rõ để bạn phân biệt với giọng người thật. Khi có bản thu âm thật, app sẽ ưu tiên bản thật.</p>
       </details>
       <details>
-        <summary>Tôi dùng iPhone/Windows thì sao?</summary>
-        <p>Bản v1.1.2 có <code>zenglish-iOS-1.1.2.ipa</code>, <code>zenglish-Windows-1.1.2.zip</code> và <code>zenglish-Linux-1.1.2.zip</code> trong trang Releases — bạn có thể thử, nhưng giai đoạn beta tập trung tối ưu cho Android.</p>
+        <summary>Tôi dùng iPhone hay máy tính thì sao?</summary>
+        <p>Bạn có thể mở bản web trên mọi thiết bị để học thử. Bản tải về hiện tối ưu nhất cho điện thoại Android.</p>
       </details>
       <details>
-        <summary>Dữ liệu học của tôi có bị gửi đi đâu không?</summary>
-        <p>Không. Tiến trình lưu bằng SharedPreferences ngay trên máy, không tài khoản, không đồng bộ. Remote AI bị tắt ngay cả khi có cấu hình key.</p>
+        <summary>Dữ liệu học có bị gửi đi đâu không?</summary>
+        <p>Không. Mọi thứ lưu trên máy của bạn, không cần tài khoản, không gửi đi đâu cả.</p>
       </details>
     </div>
   </div>
@@ -186,7 +186,7 @@
     <div class="feedback-block">
       <p class="feedback-lead">Gửi ẩn danh ngay trên trang này — không cần tài khoản GitHub hay email. Nếu bạn đã có tài khoản GitHub, có thể dùng link phụ bên dưới.</p>
 
-      <form id="feedback-form" data-app="ZenGlish" data-formspree="https://formspree.io/f/PLACEHOLDER_ZENGLISH_FORM_ID" novalidate>
+      <form id="feedback-form" data-app="ZenGlish" data-formspree="https://formspree.io/f/xwlldgze" novalidate>
         <input type="hidden" name="app" value="ZenGlish">
         <input type="hidden" name="_subject" value="[Bug] ZenGlish — báo lỗi từ Pabhassara Lab">
         <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -232,7 +232,7 @@
         <a href="https://github.com/Pabhassaracitto/zenglish/issues/new?title=%5B%C4%90%E1%BB%81%20xu%E1%BA%A5t%5D&labels=enhancement&body=**T%C3%B4i%20mu%E1%BB%91n...**%0A%0A**V%E1%BA%A5n%20%C4%91%E1%BB%81%20c%E1%BA%A7n%20gi%E1%BA%A3i%20quy%E1%BA%BFt%3A**%0A%0A**%C4%90%E1%BB%81%20xu%E1%BA%A5t%20c%E1%BB%A7a%20t%C3%B4i%3A**" target="_blank" rel="noopener">💡 Góp ý tính năng</a>
         — tiêu đề/nhãn/nội dung đã điền sẵn.
       </div>
-      <p class="privacy-note">Form ẩn danh gửi qua Formspree; chủ dự án cần thay <code>PLACEHOLDER_ZENGLISH_FORM_ID</code> bằng Form ID thật tại <a href="https://formspree.io" target="_blank" rel="noopener" style="border:none;">formspree.io</a> để kích hoạt. Trước đó form sẽ hướng dẫn dùng link GitHub.</p>
+      <p class="privacy-note">Form ẩn danh gửi qua Formspree — tin nhắn được chuyển tới chủ dự án. Bạn có thể để trống email nếu muốn ẩn danh hoàn toàn. Nội dung không hiển thị công khai trên GitHub.</p>
     </div>
   </div>
 </section>
